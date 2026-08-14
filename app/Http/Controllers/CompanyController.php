@@ -46,7 +46,22 @@ class CompanyController extends Controller
 
     public function about()
     {
-        return view('pages.about');
+        $values = [
+            ['icon' => 'M13 10V3L4 14h7v7l9-11h-7z', 'title' => 'Stewardship', 'description' => 'Earning and extending trust by taking responsibility for our clients, people, and communities.'],
+            ['icon' => 'M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z', 'title' => 'Best People', 'description' => 'Attracting and developing the best talent to deliver outstanding results for our clients.'],
+            ['icon' => 'M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z', 'title' => 'Client Value Creation', 'description' => 'Enabling clients to become high-performance businesses through innovation.'],
+            ['icon' => 'M12 21a9 9 0 100-18 9 9 0 000 18zM8 14V8m0 6l4 2 4-2V8', 'title' => 'One Global Network', 'description' => 'Harnessing the power of a connected, collaborative global organization.'],
+            ['icon' => 'M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9', 'title' => 'Respect for the Individual', 'description' => 'Valuing diversity and treating every person with dignity and fairness.'],
+            ['icon' => 'M13 10V3L4 14h7v7l9-11h-7z', 'title' => 'Integrity', 'description' => 'Doing what is right, even when it is not the easiest path.'],
+        ];
+
+        $team = [
+            ['name' => 'Julie Sweet', 'role' => 'Chief Executive Officer', 'initials' => 'JS'],
+            ['name' => 'Karthik Suri', 'role' => 'Chief Technology Officer', 'initials' => 'KS'],
+            ['name' => 'Jo Deblaere', 'role' => 'Chief Operating Officer', 'initials' => 'JD'],
+        ];
+
+        return view('pages.about', compact('values', 'team'));
     }
 
     public function services()
